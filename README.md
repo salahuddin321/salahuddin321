@@ -1,120 +1,117 @@
 # Salahuddin Ansari
 
-**BCA Final-Year Student | Aspiring Software Developer | Full-Stack Development & Data Analytics**
+### BCA Final-Year Student | Software Developer | Full-Stack Development & Data Analytics
 
-I am a final-year Bachelor of Computer Applications (BCA) student with an interest in software engineering, backend development, and data analytics.
+Building practical software applications and exploring technologies that solve real-world problems.
 
-I enjoy designing and developing practical software applications, working with different technologies, and applying programming concepts to solve real-world problems. I am continuously improving my technical knowledge through hands-on projects and independent learning.
+I am a Bachelor of Computer Applications (BCA) final-year student interested in software engineering, backend development, full-stack applications, and data analytics. I enjoy working on end-to-end projects, learning new technologies, and improving my problem-solving skills through practical development.
+
+---
 
 ## About Me
 
-- Pursuing Bachelor of Computer Applications (BCA).
-- Interested in software engineering and application development.
-- Experienced in developing web-based and full-stack applications.
-- Exploring data analytics and machine learning.
-- Interested in backend development, database management, and system design.
-- Focused on writing maintainable code and building practical solutions.
+- 🎓 BCA Final-Year Student
+- 💻 Interested in Software Engineering and Full-Stack Development
+- ☕ Working with Java, Spring Boot, Python, and JavaScript
+- 📊 Exploring Data Analytics and Machine Learning
+- 🗄️ Interested in Database Management and REST API Development
+- 🌱 Continuously learning and building practical applications
 
-## Technical Skills
+---
 
-**Programming Languages**
-- Python
-- Java
-- C
-- C++
-- JavaScript
+## Technical Expertise
 
-**Frontend Development**
-- HTML5
-- CSS3
-- JavaScript
-- React.js
+| Domain                | Technologies                                              |
+| --------------------- | --------------------------------------------------------- |
+| Programming Languages | Python, Java, C, C++, JavaScript                          |
+| Frontend Development  | HTML5, CSS3, JavaScript, React                            |
+| Backend Development   | Java, Spring Boot, Python, FastAPI, REST APIs             |
+| Databases             | MySQL, MongoDB                                            |
+| Data Analytics        | Pandas, NumPy, Matplotlib, Seaborn                        |
+| Machine Learning      | Scikit-learn, K-Means, PCA, RFM Analysis                  |
+| Mobile Development    | Flutter, Dart                                             |
+| Tools & Platforms     | Git, GitHub, Docker, VS Code, Jupyter Notebook, Streamlit |
 
-**Backend Development**
-- Java Spring Boot
-- Python FastAPI
-- REST API Development
+---
 
-**Database Technologies**
-- MySQL
-- MongoDB
-
-**Data Analytics & Machine Learning**
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- RFM Analysis
-- K-Means Clustering
-
-**Mobile Application Development**
-- Flutter
-- Dart
-
-**Development Tools**
-- Git
-- GitHub
-- Docker
-- Visual Studio Code
-- Jupyter Notebook
-- Streamlit
-
-## Selected Projects
+## Featured Projects
 
 ### 1. Cooperative Gig Services Platform
+
+**Cooperative Gig Marketplace | AI-Powered Workforce Management**
 
 A cooperative-focused gig services platform designed to connect customers with skilled workers through digital service booking, workforce management, and AI-assisted demand forecasting.
 
 **Key Highlights**
+
 - Customer and worker management.
 - Service booking and job tracking.
 - Administrative and cooperative management.
 - AI-based workforce demand forecasting.
 - REST API integration.
-- Flutter-based mobile application.
+- Flutter mobile application.
+- English and Hindi language support.
 
-**Technologies:** Java, Spring Boot, MySQL, Python, FastAPI, Scikit-learn, Flutter, Dart, Docker.
+**Technology Stack:** Java, Spring Boot, MySQL, Python, FastAPI, Scikit-learn, Flutter, Dart, Docker.
 
-**Repository:** [Cooperative Gig Platform](https://github.com/salahuddin321/cooperative-gig-platform)
+[Repository](https://github.com/salahuddin321/cooperative-gig-platform) | [Live Application](https://cooperative-gig-platform.onrender.com/)
 
-**Live Application:** [View Project](https://cooperative-gig-platform.onrender.com/)
+### 2. Customer Segmentation & Sales Analytics
 
-### 2. Student Management System
+**Data Analytics | Machine Learning**
 
-A web-based student management application developed to organize student information and academic management workflows.
-
-**Repository:** [Student Management System](https://github.com/salahuddin321/student-attendance-management-system-)
-
-### 3. Customer Segmentation & Sales Analytics
-
-An end-to-end data analytics project focused on analyzing customer purchasing behavior, identifying customer segments, and generating actionable sales insights.
+An end-to-end analytics solution designed to understand customer purchasing behavior, identify customer segments, and generate meaningful business insights.
 
 **Key Highlights**
+
 - Data cleaning and exploratory data analysis.
 - RFM-based customer analysis.
-- K-Means customer segmentation.
+- K-Means clustering.
 - PCA-based dimensionality reduction.
 - Interactive Streamlit dashboard.
 
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Streamlit.
+**Technology Stack:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Streamlit.
 
-## Currently Exploring
+### 3. Student Management System
 
-- Data Structures and Algorithms
-- Advanced Python Programming
-- Backend Architecture
-- Machine Learning
-- Software Engineering Practices
+**Web Application | Academic Management**
 
-## Professional Interests
+A web-based application developed to organize student information and academic management workflows.
 
-Software Development | Full-Stack Engineering | Backend Development | Data Analytics | Machine Learning
-
-## Connect
-
-**GitHub:** [github.com/salahuddin321](https://github.com/salahuddin321)
+[GitHub Repository](https://github.com/salahuddin321/student-attendance-management-system-)
 
 ---
 
-I appreciate you taking the time to explore my work and projects.
+## Currently Exploring
+
+- Advanced Python Programming
+- Data Structures and Algorithms
+- Backend Development and System Architecture
+- Machine Learning
+- Software Engineering Best Practices
+
+---
+
+## GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=salahuddin321&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=salahuddin321\&show_icons=true\&hide_border=true\&theme=transparent)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=salahuddin321&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=salahuddin321\&layout=compact\&hide_border=true\&theme=transparent)" height="165" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=salahuddin321&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=salahuddin321\&hide_border=true\&theme=transparent)" width="65%" /> \</p>
+
+---
+
+## Contribution Activity
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=salahuddin321&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=salahuddin321\&theme=github-compact\&hide_border=true)" width="100%" /> \</p>
+
+---
+
+## Connect With Me
+
+- **GitHub:** [github.com/salahuddin321](https://github.com/salahuddin321)
+
+---
+
+\<p align="center">
+&#x20; \<b>Learn. Build. Analyze. Improve.\</b>
+\</p>
